@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-29T14:24+00:00",
+ "checked": "2026-11-30T17:08+00:00",
  "companies": [
   {
    "name": "Stripe",
@@ -7,11 +7,11 @@
    "token": "stripe",
    "website": "stripe.com",
    "board_ok": true,
-   "jobs_total": 771,
+   "jobs_total": 769,
    "jobs_ireland": 100,
    "links_board": true,
    "careers_page": "https://stripe.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Intercom",
@@ -19,11 +19,11 @@
    "token": "intercom",
    "website": "intercom.com",
    "board_ok": true,
-   "jobs_total": 135,
-   "jobs_ireland": 69,
+   "jobs_total": 132,
+   "jobs_ireland": 67,
    "links_board": true,
    "careers_page": "https://fin.ai/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Datadog",
@@ -31,11 +31,11 @@
    "token": "datadog",
    "website": "datadoghq.com",
    "board_ok": true,
-   "jobs_total": 392,
-   "jobs_ireland": 25,
+   "jobs_total": 390,
+   "jobs_ireland": 26,
    "links_board": true,
    "careers_page": "https://careers.datadoghq.com",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Cloudflare",
@@ -43,11 +43,11 @@
    "token": "cloudflare",
    "website": "cloudflare.com",
    "board_ok": true,
-   "jobs_total": 532,
+   "jobs_total": 534,
    "jobs_ireland": 0,
    "links_board": false,
    "careers_page": "https://www.cloudflare.com/careers/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "MongoDB",
@@ -55,11 +55,11 @@
    "token": "mongodb",
    "website": "mongodb.com",
    "board_ok": true,
-   "jobs_total": 424,
-   "jobs_ireland": 76,
+   "jobs_total": 422,
+   "jobs_ireland": 75,
    "links_board": true,
    "careers_page": "https://www.mongodb.com:443/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Squarespace",
@@ -68,10 +68,10 @@
    "website": "squarespace.com",
    "board_ok": true,
    "jobs_total": 20,
-   "jobs_ireland": 3,
+   "jobs_ireland": 4,
    "links_board": true,
    "careers_page": "https://www.squarespace.com/about/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "GitLab",
@@ -79,11 +79,11 @@
    "token": "gitlab",
    "website": "gitlab.com",
    "board_ok": true,
-   "jobs_total": 244,
+   "jobs_total": 243,
    "jobs_ireland": 9,
    "links_board": false,
    "careers_page": "https://about.gitlab.com/jobs/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Toast",
@@ -91,11 +91,11 @@
    "token": "toast",
    "website": "toasttab.com",
    "board_ok": true,
-   "jobs_total": 296,
+   "jobs_total": 293,
    "jobs_ireland": 34,
    "links_board": true,
    "careers_page": "https://careers.toasttab.com/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Dropbox",
@@ -103,11 +103,11 @@
    "token": "dropbox",
    "website": "dropbox.com",
    "board_ok": true,
-   "jobs_total": 51,
+   "jobs_total": 53,
    "jobs_ireland": 6,
    "links_board": true,
    "careers_page": "https://www.dropbox.jobs/en/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Airbnb",
@@ -115,11 +115,11 @@
    "token": "airbnb",
    "website": "airbnb.com",
    "board_ok": true,
-   "jobs_total": 200,
+   "jobs_total": 195,
    "jobs_ireland": 13,
    "links_board": true,
    "careers_page": "https://careers.airbnb.com/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Pinterest",
@@ -127,11 +127,11 @@
    "token": "pinterest",
    "website": "pinterest.com",
    "board_ok": true,
-   "jobs_total": 164,
+   "jobs_total": 162,
    "jobs_ireland": 7,
    "links_board": false,
    "careers_page": "https://www.pinterestcareers.com/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Reddit",
@@ -143,7 +143,7 @@
    "jobs_ireland": 5,
    "links_board": true,
    "careers_page": "https://redditinc.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Twilio",
@@ -151,11 +151,11 @@
    "token": "twilio",
    "website": "twilio.com",
    "board_ok": true,
-   "jobs_total": 114,
+   "jobs_total": 113,
    "jobs_ireland": 11,
    "links_board": false,
    "careers_page": "https://jobs.twilio.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Okta",
@@ -163,11 +163,11 @@
    "token": "okta",
    "website": "okta.com",
    "board_ok": true,
-   "jobs_total": 360,
-   "jobs_ireland": 19,
+   "jobs_total": 358,
+   "jobs_ireland": 18,
    "links_board": true,
    "careers_page": "https://jobs.okta.com/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Coinbase",
@@ -175,11 +175,11 @@
    "token": "coinbase",
    "website": "coinbase.com",
    "board_ok": true,
-   "jobs_total": 257,
+   "jobs_total": 255,
    "jobs_ireland": 7,
    "links_board": true,
    "careers_page": "https://www.coinbase.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Figma",
@@ -187,11 +187,11 @@
    "token": "figma",
    "website": "figma.com",
    "board_ok": true,
-   "jobs_total": 140,
+   "jobs_total": 136,
    "jobs_ireland": 0,
    "links_board": true,
    "careers_page": "https://www.figma.com/careers/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Samsara",
@@ -199,11 +199,11 @@
    "token": "samsara",
    "website": "samsara.com",
    "board_ok": true,
-   "jobs_total": 317,
+   "jobs_total": 310,
    "jobs_ireland": 4,
    "links_board": true,
    "careers_page": "https://www.samsara.com/company/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Databricks",
@@ -215,7 +215,7 @@
    "jobs_ireland": 6,
    "links_board": true,
    "careers_page": "https://jobs.databricks.com/login",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Qualtrics",
@@ -223,11 +223,11 @@
    "token": "qualtrics",
    "website": "qualtrics.com",
    "board_ok": true,
-   "jobs_total": 177,
-   "jobs_ireland": 4,
+   "jobs_total": 184,
+   "jobs_ireland": 8,
    "links_board": true,
    "careers_page": "https://jobs.qualtrics.com/login",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Anthropic",
@@ -235,11 +235,11 @@
    "token": "anthropic",
    "website": "anthropic.com",
    "board_ok": true,
-   "jobs_total": 634,
+   "jobs_total": 629,
    "jobs_ireland": 10,
    "links_board": true,
    "careers_page": "https://www.anthropic.com/careers/jobs",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Tines",
@@ -251,7 +251,7 @@
    "jobs_ireland": 6,
    "links_board": false,
    "careers_page": "https://www.tines.com/careers/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Flipdish",
@@ -263,7 +263,7 @@
    "jobs_ireland": 4,
    "links_board": true,
    "careers_page": "https://www.flipdish.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Elastic",
@@ -271,11 +271,11 @@
    "token": "elastic",
    "website": "elastic.co",
    "board_ok": true,
-   "jobs_total": 376,
+   "jobs_total": 374,
    "jobs_ireland": 22,
    "links_board": true,
    "careers_page": "https://jobs.elastic.co/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Duolingo",
@@ -287,7 +287,7 @@
    "jobs_ireland": 0,
    "links_board": true,
    "careers_page": "https://careers.duolingo.com",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Glean",
@@ -295,11 +295,11 @@
    "token": "gleanwork",
    "website": "glean.com",
    "board_ok": true,
-   "jobs_total": 121,
+   "jobs_total": 120,
    "jobs_ireland": 0,
    "links_board": false,
    "careers_page": "https://www.glean.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Vercel",
@@ -311,7 +311,7 @@
    "jobs_ireland": 0,
    "links_board": true,
    "careers_page": "https://vercel.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Grafana Labs",
@@ -319,11 +319,11 @@
    "token": "grafanalabs",
    "website": "grafana.com",
    "board_ok": true,
-   "jobs_total": 137,
+   "jobs_total": 133,
    "jobs_ireland": 55,
    "links_board": true,
    "careers_page": "https://grafana.com/careers/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Contentful",
@@ -331,11 +331,11 @@
    "token": "contentful",
    "website": "contentful.com",
    "board_ok": true,
-   "jobs_total": 49,
+   "jobs_total": 48,
    "jobs_ireland": 1,
    "links_board": null,
    "careers_page": "",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Trustpilot",
@@ -343,11 +343,11 @@
    "token": "trustpilot",
    "website": "trustpilot.com",
    "board_ok": true,
-   "jobs_total": 35,
+   "jobs_total": 34,
    "jobs_ireland": 0,
    "links_board": true,
    "careers_page": "https://corporate.trustpilot.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Wise",
@@ -355,11 +355,11 @@
    "token": "wise",
    "website": "wise.com",
    "board_ok": true,
-   "jobs_total": 18,
+   "jobs_total": 19,
    "jobs_ireland": 0,
    "links_board": false,
    "careers_page": "https://wise.jobs/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Monzo",
@@ -367,11 +367,11 @@
    "token": "monzo",
    "website": "monzo.com",
    "board_ok": true,
-   "jobs_total": 55,
+   "jobs_total": 59,
    "jobs_ireland": 4,
    "links_board": true,
    "careers_page": "https://monzo.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Deliveroo",
@@ -379,11 +379,11 @@
    "token": "deliveroo",
    "website": "deliveroo.co.uk",
    "board_ok": true,
-   "jobs_total": 198,
+   "jobs_total": 201,
    "jobs_ireland": 5,
    "links_board": false,
    "careers_page": "https://careers.deliveroo.co.uk/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Klaviyo",
@@ -395,7 +395,7 @@
    "jobs_ireland": 12,
    "links_board": true,
    "careers_page": "https://www.klaviyo.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "PagerDuty",
@@ -407,7 +407,7 @@
    "jobs_ireland": 0,
    "links_board": false,
    "careers_page": "https://careers.pagerduty.com/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Udemy",
@@ -415,11 +415,11 @@
    "token": "udemy",
    "website": "udemy.com",
    "board_ok": true,
-   "jobs_total": 3,
-   "jobs_ireland": 1,
+   "jobs_total": 2,
+   "jobs_ireland": 0,
    "links_board": null,
    "careers_page": "",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Doctolib",
@@ -431,7 +431,7 @@
    "jobs_ireland": 0,
    "links_board": null,
    "careers_page": "",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Wrike",
@@ -439,11 +439,11 @@
    "token": "wrike",
    "website": "wrike.com",
    "board_ok": true,
-   "jobs_total": 57,
+   "jobs_total": 58,
    "jobs_ireland": 6,
    "links_board": true,
    "careers_page": "https://www.wrike.com/jobs/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Palantir",
@@ -451,11 +451,11 @@
    "token": "palantir",
    "website": "palantir.com",
    "board_ok": true,
-   "jobs_total": 305,
+   "jobs_total": 298,
    "jobs_ireland": 0,
    "links_board": true,
    "careers_page": "https://www.palantir.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Spotify",
@@ -463,11 +463,11 @@
    "token": "spotify",
    "website": "spotify.com",
    "board_ok": true,
-   "jobs_total": 98,
+   "jobs_total": 101,
    "jobs_ireland": 1,
    "links_board": false,
    "careers_page": "https://www.spotify.com/us/work-with-us/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Kpler",
@@ -479,7 +479,7 @@
    "jobs_ireland": 0,
    "links_board": true,
    "careers_page": "https://www.kpler.com/company/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Swile",
@@ -491,7 +491,7 @@
    "jobs_ireland": 0,
    "links_board": false,
    "careers_page": "https://www.swile.co/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Ramp",
@@ -499,11 +499,11 @@
    "token": "ramp",
    "website": "ramp.com",
    "board_ok": true,
-   "jobs_total": 183,
+   "jobs_total": 182,
    "jobs_ireland": 0,
    "links_board": true,
    "careers_page": "https://ramp.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Linear",
@@ -515,7 +515,7 @@
    "jobs_ireland": 8,
    "links_board": true,
    "careers_page": "https://linear.app/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "OpenAI",
@@ -523,11 +523,11 @@
    "token": "openai",
    "website": "openai.com",
    "board_ok": true,
-   "jobs_total": 876,
-   "jobs_ireland": 23,
+   "jobs_total": 870,
+   "jobs_ireland": 24,
    "links_board": false,
    "careers_page": "https://openai.com/careers/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Notion",
@@ -535,11 +535,11 @@
    "token": "notion",
    "website": "notion.so",
    "board_ok": true,
-   "jobs_total": 174,
+   "jobs_total": 175,
    "jobs_ireland": 37,
    "links_board": true,
    "careers_page": "https://www.notion.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "PostHog",
@@ -551,7 +551,7 @@
    "jobs_ireland": 1,
    "links_board": false,
    "careers_page": "https://posthog.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Evervault",
@@ -563,7 +563,7 @@
    "jobs_ireland": 0,
    "links_board": false,
    "careers_page": "https://evervault.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Cohere",
@@ -571,11 +571,11 @@
    "token": "cohere",
    "website": "cohere.com",
    "board_ok": true,
-   "jobs_total": 121,
+   "jobs_total": 122,
    "jobs_ireland": 5,
    "links_board": true,
    "careers_page": "https://cohere.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "ElevenLabs",
@@ -583,11 +583,11 @@
    "token": "elevenlabs",
    "website": "elevenlabs.io",
    "board_ok": true,
-   "jobs_total": 109,
+   "jobs_total": 105,
    "jobs_ireland": 17,
    "links_board": false,
    "careers_page": "https://elevenlabs.io/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Synthesia",
@@ -599,7 +599,7 @@
    "jobs_ireland": 5,
    "links_board": true,
    "careers_page": "https://www.synthesia.io:443/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Supabase",
@@ -611,7 +611,7 @@
    "jobs_ireland": 52,
    "links_board": true,
    "careers_page": "https://supabase.com/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Multiverse",
@@ -623,7 +623,7 @@
    "jobs_ireland": 0,
    "links_board": true,
    "careers_page": "https://www.multiverse.io/careers/were-hiring",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Kota",
@@ -635,7 +635,7 @@
    "jobs_ireland": 12,
    "links_board": true,
    "careers_page": "https://kota.io/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Hex",
@@ -647,7 +647,7 @@
    "jobs_ireland": 0,
    "links_board": false,
    "careers_page": "https://hex.tech/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Fin",
@@ -659,7 +659,7 @@
    "jobs_ireland": 0,
    "links_board": false,
    "careers_page": "https://fin.ai/careers",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Visa",
@@ -671,7 +671,7 @@
    "jobs_ireland": 0,
    "links_board": null,
    "careers_page": "",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "ServiceNow",
@@ -679,11 +679,11 @@
    "token": "ServiceNow",
    "website": "servicenow.com",
    "board_ok": true,
-   "jobs_total": 20,
-   "jobs_ireland": 20,
+   "jobs_total": 19,
+   "jobs_ireland": 19,
    "links_board": false,
    "careers_page": "https://careers.servicenow.com/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Bosch",
@@ -695,7 +695,7 @@
    "jobs_ireland": 0,
    "links_board": null,
    "careers_page": "",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Equinix",
@@ -707,7 +707,7 @@
    "jobs_ireland": 0,
    "links_board": null,
    "careers_page": "",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Version 1",
@@ -715,11 +715,11 @@
    "token": "Version1",
    "website": "version1.com",
    "board_ok": true,
-   "jobs_total": 43,
-   "jobs_ireland": 43,
+   "jobs_total": 46,
+   "jobs_ireland": 46,
    "links_board": false,
    "careers_page": "https://www.version1.com/careers/",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Ubisoft",
@@ -731,7 +731,7 @@
    "jobs_ireland": 0,
    "links_board": null,
    "careers_page": "",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Wolters Kluwer",
@@ -743,7 +743,7 @@
    "jobs_ireland": 0,
    "links_board": null,
    "careers_page": "",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Experian",
@@ -755,7 +755,7 @@
    "jobs_ireland": 0,
    "links_board": null,
    "careers_page": "",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Sky",
@@ -767,7 +767,7 @@
    "jobs_ireland": 0,
    "links_board": null,
    "careers_page": "",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   },
   {
    "name": "Abbott",
@@ -779,7 +779,7 @@
    "jobs_ireland": 0,
    "links_board": null,
    "careers_page": "",
-   "checked": "2026-11-29"
+   "checked": "2026-11-30"
   }
  ]
 }
